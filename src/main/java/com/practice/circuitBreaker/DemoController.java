@@ -12,6 +12,9 @@ public class DemoController {
 
     @GetMapping("/call-external-service")
     public String callExternalService () {
-        return externalServiceCaller.callingExternalService();
+        for (int i = 0 ; i < 15 ; i++)
+            System.out.println(externalServiceCaller.callingExternalService());
+
+        return "dummy response";
     }
 }
